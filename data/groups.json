@@ -1,5 +1,24 @@
 [
   {
+    "id": "biohacking-longevity-protocols-hub-reddit-14",
+    "title": "r/personalfinance Healthcare & Longevity Allocations",
+    "platform": "Reddit",
+    "category": "Planning",
+    "memberCount": "19,000,000+ members",
+    "description": "HSA strategies, long-term care insurance, executive physical allocations, and longevity budgeting.",
+    "joinUrl": "https://www.reddit.com/r/personalfinance/",
+    "tags": [
+      "planning",
+      "hsa",
+      "longevity",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "biohacking-longevity-protocols-hub-reddit-13",
     "title": "r/sleep Circadian Rhythm & Sleep Optimization",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -418,24 +437,6 @@
     "lastUpdated": "2026-09-13"
   },
   {
-    "id": "biohacking-longevity-protocols-hub-reddit-14",
-    "title": "r/personalfinance Healthcare & Longevity Allocations",
-    "platform": "Reddit",
-    "category": "Planning",
-    "memberCount": "19,000,000+ members",
-    "description": "HSA strategies, long-term care insurance, executive physical allocations, and longevity budgeting.",
-    "joinUrl": "https://www.reddit.com/r/personalfinance/",
-    "tags": [
-      "planning",
-      "hsa",
-      "longevity",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
     "id": "biohacking-longevity-protocols-hub-reddit-15",
     "title": "r/financialindependence FIRE & Vitality Guild",
     "platform": "Reddit",
@@ -663,23 +664,6 @@
       "ml-health",
       "digest",
       "sensors"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
-    "id": "biohacking-longevity-protocols-hub-discord-28",
-    "title": "Capital Finance & Longevity Investment Discord",
-    "platform": "Discord",
-    "category": "Finance",
-    "memberCount": "40,000+ members",
-    "description": "Investing in biotech equities, longevity therapeutic developers, and health diagnostics.",
-    "joinUrl": "https://www.reddit.com/r/personalfinance/",
-    "tags": [
-      "finance",
-      "biotech-investing",
-      "discord"
     ],
     "verified": true,
     "featured": false,
