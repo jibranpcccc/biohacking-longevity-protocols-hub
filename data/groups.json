@@ -1,5 +1,24 @@
 [
   {
+    "id": "biohacking-longevity-protocols-hub-telegram-16",
+    "title": "Bloomberg Health Tech & Biotech Feed",
+    "platform": "Telegram",
+    "category": "Biotech",
+    "memberCount": "120,000+ members",
+    "description": "Global reporting on clinical trials, pharmaceutical FDA clearances, and biomedical hardware innovations.",
+    "joinUrl": "https://t.me/bloomberg",
+    "tags": [
+      "telegram",
+      "biotech",
+      "fda",
+      "news"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "biohacking-longevity-protocols-hub-reddit-15",
     "title": "r/financialindependence FIRE & Vitality Guild",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -472,24 +491,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "biohacking-longevity-protocols-hub-telegram-16",
-    "title": "Bloomberg Health Tech & Biotech Feed",
-    "platform": "Telegram",
-    "category": "Biotech",
-    "memberCount": "120,000+ members",
-    "description": "Global reporting on clinical trials, pharmaceutical FDA clearances, and biomedical hardware innovations.",
-    "joinUrl": "https://t.me/bloomberg",
-    "tags": [
-      "telegram",
-      "biotech",
-      "fda",
-      "news"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "biohacking-longevity-protocols-hub-telegram-17",
